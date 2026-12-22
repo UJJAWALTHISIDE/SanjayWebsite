@@ -38,7 +38,7 @@ export default function Header({ onToggleChat, chatOpen }) {
           {!logoErr ? (
             <img
               src="https://chatgpt.com/backend-api/estuary/public_content/enc/eyJpZCI6Im1fNmFiMTcwNTZlYzZjODE5MWIxODQwZjAxNGYxYjZiODA6c2VkaW1lbnQ6Ly83NDVhNzZjMmUxMWQzN2EjZmlsZV8wMDAwMDAwMDdlM2M4MjBiYTk2ZTAyOGQxNzllZTA4NSN1bmZ1cmwiLCJnaXptb29pZCI6bnVsbCwid2lkIjpudWxsLCJvaWQiOm51bGwsInNpZCI6bnVsbCwiY3MiOm51bGwsImZuIjpudWxsLCJjZCI6bnVsbCwidHMiOiIyMDcxNyIsInAiOiJweWkiLCJjaWQiOiIxIiwic2lnIjoiZTM0NjM4NGVkZDhhOTQ3Mzc3MjI4OGU1YTBjMGZiOWZhZmFkM2YzZDlhOWQ3ZDhkNTA4MTZjN2M4NzRlYWRjMSIsInYiOiIwIiwiY2RuIjpudWxsLCJjcCI6bnVsbCwibWEiOm51bGx9"
-              alt="Project Sanjaya Logo"
+              alt="Project Sanjay Logo"
               onError={() => setLogoErr(true)}
               style={{
                 width: 38,
@@ -89,7 +89,7 @@ export default function Header({ onToggleChat, chatOpen }) {
               </span>
             </div>
             <p style={{ fontFamily: 'Inter, sans-serif', fontSize: '0.64rem', color: '#64748b', marginTop: 2, letterSpacing: '0.01em' }}>
-              LiDAR Vision · Autonomous 3D Perception Engine
+              LiDAR Vision · Autonomous 2.5D Spatial Perception Engine
             </p>
           </div>
 

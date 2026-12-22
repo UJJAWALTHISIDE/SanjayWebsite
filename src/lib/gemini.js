@@ -107,7 +107,7 @@ function generateSanjayFallbackResponse(prompt) {
 
   return `**SANJAY Autonomous LiDAR Vision Assistant:**
 
-• **System Overview:** SANJAY fuses real-time LiDAR 3D perception with Cartesian Semantic Processing for high-speed autonomous navigation.
+• **System Overview:** SANJAY uses 3D LiDAR input with 2.5D perception and Cartesian Semantic Processing for high-speed autonomous navigation.
 • **Key Modules:** 
   1. Semantic Foveation (Dynamic GPU compute allocation)
   2. Square Grids (Trig-free Cartesian spatial mapping)

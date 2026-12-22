@@ -5,7 +5,7 @@ export const VIDEO_PLAYLIST = [
     id: 'normal-view',
     title: 'Normal View',
     subtitle: 'Standard Stream',
-    description: 'Real-time 3D LiDAR point-cloud perception feed',
+    description: '3D LiDAR input with 2.5D perception',
     src: 'https://res.cloudinary.com/akxkwuzs/video/upload/v1790019233/WhatsApp_Video_2026-09-22_at_12.58.42_AM.mp4',
     accentColor: '#3b82f6',
     icon: '📹',

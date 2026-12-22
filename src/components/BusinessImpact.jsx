@@ -10,7 +10,7 @@ export const PILLARS = [
     accentColor: '#2563eb',
     gradientBg: 'linear-gradient(135deg, rgba(37,99,235,0.06) 0%, rgba(59,130,246,0.02) 100%)',
     borderColor: '#dbeafe',
-    description: `Project Sanjaya's LiDAR engine slices through India's most challenging driving conditions—from dense North Indian winter smog to heavy monsoon rains—providing life-saving, zero-visibility hazard detection where standard optical cameras completely fail.`,
+    description: `Project Sanjay's LiDAR engine enhances environmental perception in challenging Indian driving conditions—from North Indian winter fog to monsoon rains—using 3D LiDAR data converted into an efficient 2.5D spatial representation to support obstacle and road-hazard detection beyond conventional camera-based perception.`,
     highlights: [
       'Penetrates North Indian winter fog & heavy monsoon downpours',
       'Zero-visibility detection of unlit vehicles, cattle, and pedestrians',
@@ -26,10 +26,10 @@ export const PILLARS = [
     accentColor: '#7c3aed',
     gradientBg: 'linear-gradient(135deg, rgba(124,58,237,0.06) 0%, rgba(139,92,246,0.02) 100%)',
     borderColor: '#ddd6fe',
-    description: `Our trig-free Cartesian Semantic Processing allows real-time 3D perception to run on normal, affordable GPUs. This brings high-end autonomous safety features to mid-range Indian vehicles without the massive hardware costs usually required by traditional LiDAR engines.`,
+    description: `Our trig-free Cartesian Semantic Processing allows real-time 2.5D perception to run on normal, affordable GPUs. This brings high-end autonomous safety features to mid-range Indian vehicles without the massive hardware costs usually required by traditional LiDAR engine`,
     highlights: [
       'Eliminates expensive trigonometric math overhead',
-      'Runs 3D perception loops on consumer-grade Automotive GPUs',
+      'Runs 2.5D spatial perception loops on consumer-grade automotive GPUs.',
       'Reduces compute hardware costs by up to 60% for OEM integration',
     ],
   },
@@ -42,10 +42,10 @@ export const PILLARS = [
     accentColor: '#059669',
     gradientBg: 'linear-gradient(135deg, rgba(5,150,105,0.06) 0%, rgba(16,185,129,0.02) 100%)',
     borderColor: '#a7f3d0',
-    description: `Positioned as a strategic asset for national security, Sanjaya powers autonomous border patrol vehicles and unmanned supply convoys operating in unmapped, treacherous terrains like the Himalayas. It enables stealth navigation in pitch-black conditions without headlights while instantly detecting geometric hazards like hidden craters or drop-offs.`,
+    description: `Positioned as a strategic asset for national security, Sanjay powers autonomous border patrol vehicles and unmanned supply convoys operating in unmapped, treacherous terrains like the Himalayas. It enables stealth navigation in pitch-black conditions without headlights while instantly detecting geometric hazards like hidden craters or drop-offs.`,
     highlights: [
       'Headlight-free blackout stealth navigation for nocturnal patrols',
-      'Instant 3D spatial mapping of unmapped Himalayan drop-offs',
+      'Real-time 2.5D elevation mapping for identifying potential Himalayan terrain hazards and drop-offs.',
       'Resilient against optical camera thermal distortion & dust clouds',
     ],
   },
@@ -160,7 +160,7 @@ export default function BusinessImpact() {
                 }}
               />
               <span style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: '0.75rem', fontWeight: 700, color: '#93c5fd', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-                PROJECT SANJAYA PERCEPTION MATRIX
+                PROJECT SANJAY PERCEPTION MATRIX
               </span>
             </div>
 
@@ -174,7 +174,7 @@ export default function BusinessImpact() {
                 lineHeight: 1.3,
               }}
             >
-              Real-Time 3D Spatial Foveation in Action
+              Real-Time 2.5D Spatial Foveation in Action
             </h3>
 
             <p style={{ fontFamily: 'Inter, sans-serif', color: '#94a3b8', fontSize: '0.9rem', lineHeight: 1.6, marginBottom: 20 }}>
@@ -208,7 +208,7 @@ export default function BusinessImpact() {
             {!imgError ? (
               <img
                 src="https://share.gemini.google/kwDTU3FdNFqi"
-                alt="Project Sanjaya LiDAR Perception Grid Visualization"
+                alt="Project Sanjay LiDAR Perception Grid Visualization"
                 onError={() => setImgError(true)}
                 style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: 14 }}
               />
@@ -217,10 +217,10 @@ export default function BusinessImpact() {
               <div style={{ padding: 24, textAlign: 'center', background: 'radial-gradient(circle at center, #1e1b4b 0%, #020617 100%)', width: '100%' }}>
                 <div style={{ fontSize: '2.5rem', marginBottom: 8 }}>🛰️ 👁️ 🚗</div>
                 <p style={{ fontFamily: "'Space Grotesk', sans-serif", fontWeight: 700, color: '#60a5fa', fontSize: '0.95rem' }}>
-                  Project Sanjaya All-Weather 3D Perception Mesh
+                  Project Sanjay All-Weather 2.5D Spatial Perception Mesh
                 </p>
                 <p style={{ fontFamily: 'Inter, sans-serif', fontSize: '0.75rem', color: '#94a3b8', marginTop: 4 }}>
-                  Real-time LiDAR point-cloud processing & Cartesian Grid Partitioning
+                  Real-time 3D LiDAR point-cloud processing & 2.5D Cartesian Grid Partitioning
                 </p>
               </div>
             )}

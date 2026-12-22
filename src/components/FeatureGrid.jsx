@@ -144,8 +144,8 @@ export default function FeatureGrid({ onDeepDive }) {
             }}
           >
             <img
-              src="/sanjaya_mythology.jpg"
-              alt="Sanjaya narrating the battlefield to King Dhritrashtra"
+              src="/sanjay_mythology.jpg"
+              alt="Sanjay narrating the battlefield to King Dhritrashtra"
               style={{
                 width: '100%',
                 height: 'auto',
@@ -187,7 +187,7 @@ export default function FeatureGrid({ onDeepDive }) {
                 marginBottom: 6,
               }}
             >
-              "Sanjaya, what do you see?"
+              "Sanjay, what do you see?"
             </h3>
 
             <p
@@ -199,7 +199,7 @@ export default function FeatureGrid({ onDeepDive }) {
                 margin: 0,
               }}
             >
-              Just as Sanjaya projected the battlefield to the blind King Dhritrashtra, Project Sanjaya acts as digital eyes for autonomous navigation.
+              Just as Sanjay projected the battlefield to the blind King Dhritrashtra, Project Sanjay acts as digital eyes for autonomous navigation.
             </p>
           </div>
         </div>

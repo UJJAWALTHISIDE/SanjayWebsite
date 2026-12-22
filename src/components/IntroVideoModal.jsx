@@ -89,7 +89,7 @@ export default function IntroVideoModal({ isOpen, onClose, onSave }) {
               Add Introduction Video
             </h3>
             <p style={{ fontFamily: 'Inter, sans-serif', fontSize: '0.78rem', color: '#64748b' }}>
-              Attach a custom video presentation or Cloudinary/YouTube link for Project Sanjaya
+              Attach a custom video presentation or Cloudinary/YouTube link for Project Sanjay
             </p>
           </div>
         </div>

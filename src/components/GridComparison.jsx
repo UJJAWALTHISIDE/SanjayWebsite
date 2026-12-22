@@ -190,7 +190,7 @@ export default function GridComparison() {
             lineHeight: 1.65,
           }}
         >
-          Modern LiDAR generates 100K–200K+ points/frame. Sanjaya’s 2.5D Cartesian mapping & multi-tier foveation eliminate compute bottlenecks while preserving elevation data.
+          Modern LiDAR generates 100K–200K+ points/frame. Sanjay’s 2.5D Cartesian mapping & multi-tier foveation eliminate compute bottlenecks while preserving elevation data.
         </p>
       </div>
 
@@ -265,7 +265,7 @@ export default function GridComparison() {
               <div>ASPECT</div>
               <div style={{ display: 'flex', alignItems: 'center', gap: 8, color: '#93c5fd' }}>
                 <span>⊞</span>
-                <span>SQUARE GRID (PROJECT SANJAYA)</span>
+                <span>SQUARE GRID (PROJECT SANJAY)</span>
               </div>
               <div style={{ color: '#cbd5e1', opacity: 0.85 }}>
                 <span>⭕ RADIAL GRID (CONVENTIONAL)</span>
@@ -370,7 +370,7 @@ export default function GridComparison() {
               <div style={{ display: 'flex', alignItems: 'center', gap: 8, color: '#16a34a', marginBottom: 8 }}>
                 <span style={{ fontSize: '1.2rem' }}>⊞</span>
                 <span style={{ fontFamily: "'Space Grotesk', sans-serif", fontWeight: 700, fontSize: '0.88rem', textTransform: 'uppercase' }}>
-                  Sanjaya's Square Grid Solution
+                  Sanjay's Square Grid Solution
                 </span>
               </div>
               <p style={{ fontFamily: 'Inter, sans-serif', fontSize: '0.82rem', color: '#14532d', lineHeight: 1.55, margin: 0 }}>
