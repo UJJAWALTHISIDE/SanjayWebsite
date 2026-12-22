@@ -109,7 +109,7 @@ export default function BusinessImpact() {
             lineHeight: 1.65,
           }}
         >
-          Scaling next-generation 3D spatial perception from consumer ADAS to high-altitude tactical mobility — optimized for complex, zero-visibility environments.
+          Scaling next-generation 2.5D spatial perception from consumer ADAS to high-altitude terrain applications — optimized for complex, zero-visibility environments.
         </p>
       </div>
 

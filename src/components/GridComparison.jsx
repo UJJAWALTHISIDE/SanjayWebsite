@@ -177,7 +177,7 @@ export default function GridComparison() {
             letterSpacing: '-0.02em',
           }}
         >
-          Why Square Cartesian Grids Outperform Radial Grids
+          Why Square Cartesian Grids Benefit 2.5D LiDAR Perception
         </h2>
 
         <p
@@ -190,7 +190,7 @@ export default function GridComparison() {
             lineHeight: 1.65,
           }}
         >
-          Modern LiDAR generates 100K–200K+ points/frame. Sanjay’s 2.5D Cartesian mapping & multi-tier foveation eliminate compute bottlenecks while preserving elevation data.
+          Modern LiDAR generates 100K–200K+ points per frame. Sanjay’s 2.5D Cartesian mapping and multi-tier foveation organize 3D point-cloud data into efficient spatial grids while preserving essential elevation information and reducing computational overhead.
         </p>
       </div>
 
